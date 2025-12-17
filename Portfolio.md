@@ -1,6 +1,6 @@
 # Kai Li Cantwell's Game Development Portfolio
 
-## Contact info: [Email](mailto:425490@graniteschools.org)
+## Contact info: [My Email](mailto:425490@graniteschools.org)
 
 ## Certifications
 ![Game Development](https://github.com/425490-lgtm/GameDevPorfolio/blob/main/images/Kai%20Li%20Cantwell_Game%20Development%20Fundamentals%201_12152025.pdf)
@@ -11,7 +11,7 @@ SpaceGame is a 2D arcade-style space shooter developed using the Processing fram
 
 ![SpaceGame](https://github.com/425490-lgtm/GameDevPorfolio/blob/main/images/SpaceGame03.png)
 
-[Repository](https://github.com/425490-lgtm/GameDevPorfolio/blob/main/README.md)
+[SpaceGame Repository](https://github.com/425490-lgtm/GameDevPorfolio/blob/main/README.md)
 
 # Term 2
 ## Maltigi's Haunted Mansion
@@ -21,6 +21,6 @@ I was responsible for creating most of the main code like the enemy and rooms cl
 
 ![Maltigi'sHauntedMansion](https://github.com/9683115-cyber/GameDev-group-7/blob/main/Code%20diagram/MaltigisHauntedMansion.png)
 
-[Repository](https://github.com/9683115-cyber/GameDev-group-7/blob/main/README.md)
+[Maltigi's Haunted Mansion Repository](https://github.com/9683115-cyber/GameDev-group-7/blob/main/README.md)
 
 
